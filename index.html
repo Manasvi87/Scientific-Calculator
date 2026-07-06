@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="math-bg">
+    <span>+</span><span>-</span><span>×</span><span>÷</span><span>√</span>
+    <span>π</span><span>Σ</span><span>∞</span><span>sin</span><span>cos</span>
+    <span>tan</span><span>log</span><span>∫</span><span>∆</span><span>x²</span>
+    <span>θ</span><span>λ</span><span>μ</span><span>Ω</span><span>≈</span>
+  </div>
+
+  <main class="calculator">
+    <div class="display">
+      <div id="expression"></div>
+      <div id="result">0</div>
+    </div>
+
+    <div class="keys">
+      <button data-action="clear" data-key="Escape" class="danger">AC</button>
+      <button data-action="delete" data-key="Backspace">DEL</button>
+      <button data-value="(" data-key="(">(</button>
+      <button data-value=")" data-key=")">)</button>
+      <button data-value="/" data-key="/">÷</button>
+
+      <button data-func="sin">sin</button>
+      <button data-func="cos">cos</button>
+      <button data-func="tan">tan</button>
+      <button data-value="^" data-key="^">xʸ</button>
+      <button data-value="*" data-key="*">×</button>
+
+      <button data-func="log">log</button>
+      <button data-func="ln">ln</button>
+      <button data-action="sqrt">√</button>
+      <button data-action="square">x²</button>
+      <button data-value="-" data-key="-">−</button>
+
+      <button data-value="7" data-key="7">7</button>
+      <button data-value="8" data-key="8">8</button>
+      <button data-value="9" data-key="9">9</button>
+      <button data-action="pi">π</button>
+      <button data-value="+" data-key="+">+</button>
+
+      <button data-value="4" data-key="4">4</button>
+      <button data-value="5" data-key="5">5</button>
+      <button data-value="6" data-key="6">6</button>
+      <button data-action="e">e</button>
+      <button data-action="percent" data-key="%">%</button>
+
+      <button data-value="1" data-key="1">1</button>
+      <button data-value="2" data-key="2">2</button>
+      <button data-value="3" data-key="3">3</button>
+      <button data-value="." data-key=".">.</button>
+      <button data-action="equals" data-key="Enter" class="equals">=</button>
+
+      <button data-value="0" data-key="0" class="zero">0</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
